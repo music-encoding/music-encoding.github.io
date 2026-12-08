@@ -16,13 +16,14 @@ Minutes: Anna Kijas
 - Updates
     - MEC 2027
         - Conference information posted to the MEI website in the News section and MEC 2027 page is live
-        - Discussed the need for an AI policy for authors and reviewers, which will be discussed at the next meeting. The [ISMIR policy]( https://ismir2026.ismir.net/ai-usage-policy) was shared as a model. 
+        - Discussed the need for an AI policy for authors and reviewers, which will be discussed at the next meeting. The [ISMIR policy](https://ismir2026.ismir.net/ai-usage-policy) was shared as a model. 
     - Anna K and Jess G are working on a draft of an MEI Administrative Handbook 
     - Developers' Workshop (Nov. 2-4)
         - People have registered and the schedule is forthcoming
         - We will test Zulip during the November Developers' workshop and request feedback from participants
         - We are also interested in learning more about using Rocket Chat but will need to connect with NFDI4Culture to get more information.
     - David and Laurent will begin working on the MEI Elections
+
 - Calendaring
     - October 19, 2026 - 12 PM (EDT) / 6 PM (CEST)
     - November 20, 2026 - 11 AM (EST) / 5 PM (CET)
