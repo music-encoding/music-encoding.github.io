@@ -19,23 +19,14 @@ Minutes: Anna Kijas
         - Conversion to Pure ODD is almost complete; will need to test guidelines before merging. Would like to have a pre-release in November and final release at the end of December or early January.
         - Tested Zulip during the workshop. The platform was a little confusing and awkward to use, especially when writing posts.
         - There were a few new people at the workshop who would have benefitted from more dedicated support time. It may be worth exploring scheduled meetings during the year when we can provide support for projects and questions or encode side-by-side.
-        - Benni mentioned the gaps that exist in the MEI Guidelines and that we should consider a hack-a-thon or dedicated time to work on the guidelines.
-    - Anna P will follow up with the NFDI4 
-
-
-
-    MEC 2027
-        - Continued discussion for an AI policy for authors and reviewers
-        - Anna K will reach out to the Program Chair and propose text for a AI policy for authors and peer reviewers
-        - Program Chair has reached out and recruited Program Committee members
+        - Benni mentioned the gaps that exist in the MEI Guidelines and that we should consider a hack-a-thon or dedicated time to work on the guidelines. Anna P raised concerns about burnout and over-commitments and the need to share the responbility for editing the MEI Guidelines. Anna K suggested having a call for new editorial members to bring new people into the workflow and not burden the same members.
     - MEI Elections
-        - David and Laurent have met to prepare for elections and will begin call for nominations around October 28, voting will end on December 16.
-    - Discussion about AI use in MEI repos
-        - We discussed the need to have a human in the loop for review of pull requests, issues, etc. Human intervention is necessary. 
-        - We will consider drafting an Agents.md file with a statement that requires disclosure when an AI agent creates content
+        - David shared that there were 7 nominations and the election period will begin on November 28.
+    - MEC 2027
+        - The CfP was posted on the MEI website with a [submission deadline](https://music-encoding.org/conference/2027/call/) of December 18.
+        - A [policy banning AI during peer-review](https://music-encoding.org/conference/2027/ai-statement/) was added to the conference pages.
 
 - Calendaring
-    - November 20, 2026 - 11 AM (EST) / 5 PM (CET)
     - December 14, 2026 - 11 AM (EST) / 5 PM (CET)
     - January 25, 2027 - 10 AM (EST) / 4 PM (CET)
 
