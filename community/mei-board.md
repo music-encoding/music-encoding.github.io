@@ -12,6 +12,12 @@ Contact the MEI Board: mei-board at lists.uni-paderborn.de
 
 ## Current Board Members
 
+### Term 2027–2029
+
+* **Vera Grund**, Department for Music History, German Historical Institute (DHI), Rome
+* **Stefan Münnich**, University of Basel
+* **Silke Reich**, Erich Wolfgang Korngold Werkausgabe, Goethe-Universität Frankfurt
+
 ### Term 2026–2028
 
 * **Jessica Grimmer**, Center for Archival Futures (CAFe) and Maryland's College of Information
@@ -23,17 +29,12 @@ Contact the MEI Board: mei-board at lists.uni-paderborn.de
 * **Anna E. Kijas (Administrative Chair)**, Lilly Music Library, Tufts University
 * **Martha Thomae (Technical Co-Chair)**, Centro de Estudos em Música (CESEM), Universidade NOVA de Lisboa
 
-### Term 2024-2026
-
-* **Maristella Feustle**, Music Library, University of North Texas
-* **Stefan Münnich**, University of Basel
-* **Laurent Pugin**, RISM Digital Center, Bern
-
 ### Previous Board Members
 
 * **Elsa De Luca**, Centro de Estudos em Música (CESEM), Universidade NOVA de Lisboa (2019–2021)
 * **Giuliano Di Bacco**, Jacobs School of Music, Indiana University, Bloomington, (2015–2017)
 * **Nobert Dubowy**, Internationale Stiftung Mozarteum, Salzburg (2018–2020)
+* **Maristella Feustle**, Music Library, University of North Texas (2024–2026)
 * **Ichiro Fujinaga**, McGill University, Montréal (2015–2021)
 * **Axel Teich Geertinger**, Danish Centre for Music Editing, Royal Library, Copenhagen, (2015–2016)
 * **Andrew Hankinson**, Bodleian Library, Oxford (2017–2019)
