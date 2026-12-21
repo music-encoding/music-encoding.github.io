@@ -15,7 +15,7 @@ Contact the MEI Board: mei-board at lists.uni-paderborn.de
 ### Term 2027–2029
 
 * **Vera Grund**, Department for Music History, German Historical Institute (DHI), Rome
-* **Stefan Münnich**, University of Basel
+* **Stefan Münnich**, Anton Webern Gesamtausgabe, University of Basel
 * **Silke Reich**, Erich Wolfgang Korngold Werkausgabe, Goethe-Universität Frankfurt
 
 ### Term 2026–2028
@@ -29,6 +29,11 @@ Contact the MEI Board: mei-board at lists.uni-paderborn.de
 * **Anna E. Kijas (Administrative Chair)**, Lilly Music Library, Tufts University
 * **Martha Thomae (Technical Co-Chair)**, Centro de Estudos em Música (CESEM), Universidade NOVA de Lisboa
 
+### Ex-Officio Board Members
+
+* **Kristina Richts-Matthaei**, Centre for Digital Music Documentation (CDMD), Academy of Sciences and Literature, Mainz
+* **Laurent Pugin**, RISM Digital Center, University of Bern
+
 ### Previous Board Members
 
 * **Elsa De Luca**, Centro de Estudos em Música (CESEM), Universidade NOVA de Lisboa (2019–2021)
@@ -36,9 +41,10 @@ Contact the MEI Board: mei-board at lists.uni-paderborn.de
 * **Nobert Dubowy**, Internationale Stiftung Mozarteum, Salzburg (2018–2020)
 * **Maristella Feustle**, Music Library, University of North Texas (2024–2026)
 * **Ichiro Fujinaga**, McGill University, Montréal (2015–2021)
-* **Axel Teich Geertinger**, Danish Centre for Music Editing, Royal Library, Copenhagen, (2015–2016)
+* **Axel Teich Geertinger**, Danish Centre for Music Editing, Royal Library, Copenhagen (2015–2016)
 * **Andrew Hankinson**, Bodleian Library, Oxford (2017–2019)
 * **Johannes Kepper**, Musikwissenschaftliches Seminar Detmold/Paderborn (2015-2025)
+* **Laurent Pugin**, RISM Digital Center, University of Bern (2015-2026)
 * **Klaus Rettinghaus**, Enote GmbH, Berlin (2022–2024)
 * **Kristina Richts-Matthaei**, Centre for Digital Music Documentation (CDMD), Academy of Sciences and Literature, Mainz (2015–2023)
 * **Perry Roland**, University of Virginia Library, Charlottesville (2015–2018, 2020–2022)
